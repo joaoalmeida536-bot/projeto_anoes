@@ -1,0 +1,330 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #111, #222);
+    color: #fff;
+}
+.topo {
+    text-align: center;
+    padding: 60px 20px;
+    background: #000000;
+    border-bottom: 50px solid rgb(240, 0, 0);
+}
+
+.topo2 {
+    text-align: center;
+    padding: 60px 20px;
+    background-image: url("Captura de ecrã 2026-01-29 152333.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-bottom: 50px solid rgb(255, 0, 0);
+    
+}
+
+.li1 {
+    text-align: center;
+    padding: 60px 20px;
+    background-position: center;
+    
+
+
+}
+
+
+.topo h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+.logo-canto {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    width: 220px;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: #1e1e1e;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.6);
+}
+
+.perfil {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.perfil img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+.video {
+    max-width: 600px;
+    margin: auto;
+    aspect-ratio: 16/9;
+}
+
+.video iframe {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.lutadores {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.lutadores img {
+    width: 150px;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+    color: #aaa;
+}
+
+.footer2 {
+    text-align: center;
+    padding: 20px;
+    background:url(ChatGPT\ Image\ 27_01_2026\,\ 14_37_26.png);
+    color: #0d0101;
+}
+
+.footer-pagamentos {
+    background-color: #1a1a1a; /* Fundo escuro igual ao da imagem */
+    color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.container-logos {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.container-logos p {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.logos-grid img {
+    max-width: 100%;
+    height: auto;
+    filter: grayscale(20%); 
+    transition: filter 0.3s ease;
+}
+
+.logos-grid img:hover {
+    filter: grayscale(0%);
+}
+
+.footer-bottom {
+    margin-top: 30px;
+    font-size: 12px;
+    color: #555;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+}
+
+.lutadores1{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.sein{
+ font-family: system-ui, -apple-system, sans-serif;
+    background: #c20a0a;
+    color: #fff;
+    padding: 16px 16px 32px 16px;
+    border-radius: 6px;
+    margin: 16px auto;      
+    display: inline-block; 
+}
+
+.tabela-resultados {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.tabela-resultados th,
+.tabela-resultados td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+.tabela-resultados th {
+    background-color: #222;
+    color: white;
+}
+
+.tabela-resultados tr:nth-child(even) {
+    background-color: #f80707;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+        justify-content: center;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 400px;
+    margin: 80px ;
+    padding: 30px;
+    background: #363535;
+    border-radius: 8px;
+    box-shadow: 0 1222px 20px rgba(0,0,0,0.15);
+    font-family: Arial, sans-serif;
+    bottom:center;
+}
+.login-box2 {
+    width: 100%;
+    max-width: 400px;
+    margin: 80px ;
+    padding: 30px;
+    background: #363535;
+    border-radius: 8px;
+    box-shadow: 0 1222px 20px rgba(0,0,0,0.15);
+    font-family: Arial, sans-serif;
+     justify-content: center;
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #ff0000;
+}
+
+.login-box label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #333;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 22px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+.login-box input:focus {
+    border-color: #c20a0a;
+    outline: none;
+    box-shadow: 0 0 5px rgba(194, 10, 10, 0.4);
+}
+
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    background: #c20a0a;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.login-box button:hover {
+    
+    background: #ff0000;
+}
+
+.stats {
+    list-style: none;
+    padding: 0;
+}
+
+.stats li {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+blockquote {
+    font-style: italic;
+    font-size: 20px;
+    background: #fc0404;
+    padding: 20px;
+    border-left: 5px solid #000000;
+}
+
+/* Container dos lutadores */
+.lutadores div {
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease;
+    cursor: pointer;
+    border-radius: 10px;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.05); /* Fundo subtil */
+}
+
+/* Efeito de Ampliação ao passar o rato (Hover) */
+.lutadores div:hover {
+    transform: scale(1.15); /* Amplia o anão em 15% */
+    z-index: 5; /* Garante que ele fica por cima dos outros */
+    box-shadow: 0 10px 30px rgba(255, 38, 0, 0.5); /* Brilho dourado de campeão */
+    background: rgba(255, 215, 0, 0.1); /* Fundo levemente dourado */
+}
+
+/* Ajuste para as imagens dentro dos cards */
+.lutadores img {
+    width: 100%;
+    border-radius: 8px;
+    display: block;
+    margin-bottom: 10px;
+    transition: filter 0.3s ease;
+}
+
+/* Efeito extra: tirar o cinzento ou aumentar saturação no hover */
+.lutadores div:hover img {
+    filter: brightness(1.2); /* Dá um destaque na iluminação da imagem */
+}
+.centro-botao {
+    display: flex;
+    justify-content: center;   /* CENTRA */
+    align-items: center;
+}

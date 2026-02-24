@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>Aposte No seu Anão Favorito</title>
+    
+    <link rel="stylesheet" href="projeto.css">
+</head>
+
+    <title>Aposte No seu Anão Favorito</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --colombia-yellow: #FCD116;
+            --colombia-blue: #003893;
+            --colombia-red: #CE1126;
+            --dark-bg: #0d0d0d;
+            --card-bg: #1a1a1a;
+        }
+
+        body { 
+            background-color: var(--dark-bg); 
+            color: #fff; 
+            font-family: 'Mulish', sans-serif; 
+        }
+
+        /* Ajuste do Topo/Menu */
+        .topo2 {
+            padding: 20px;
+            background-image: url(Captura\ de\ ecrã\ 2026-01-29\ 152333.png);
+            background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+            border-bottom: 2px solid var(--colombia-yellow);
+            text-align: center;
+        }
+
+        .logo-canto {
+            width: 80px;
+            margin-bottom: 15px;
+        }
+
+        .li1 {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .li1 a {
+            text-decoration: none;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+        }
+
+        /* Cards de Aposta */
+        .bet-card {
+            background-color: var(--card-bg);
+            border: 1px solid #333;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .odd-button {
+            background-color: #252525;
+            border: 1px solid #444;
+            color: var(--colombia-yellow);
+            padding: 10px;
+            border-radius: 8px;
+            width: 100%;
+            transition: 0.2s;
+            font-weight: bold;
+        }
+
+        .odd-button:hover { 
+            background-color: var(--colombia-yellow); 
+            color: #000; 
+        }
+
+        /* Boletim Lateral */
+        #bet-slip {
+            background: #222;
+            border: 2px solid var(--colombia-blue);
+            border-radius: 10px;
+            padding: 15px;
+            position: sticky;
+            top: 20px;
+        }
+
+        /* Footer */
+        .footer-pagamentos {
+            background-color: #1a1a1a;
+            padding: 40px 20px;
+            text-align: center;
+            border-top: 3px solid var(--colombia-red);
+            margin-top: 50px;
+        }
+
+        .logos-grid img {
+            width: 250px;
+            max-width: 90%;
+            height: auto;
+        }
+
+        .footer-bottom {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #555;
+        }
+    </style>
+     <link rel="stylesheet" href="projeto.css">
+</head>
+
+<body>
+
+<header class="topo2">
+    <nav class="menu">
+        <a href="projeto.html">
+            <img src="ChatGPT Image 27_01_2026, 14_37_26.png" class="logo-canto" alt="Logo">
+        </a>
+        <ul class="li1">
+            <li><a href="#lutadores" style="color: var(--colombia-yellow);"><strong>Lutadores</strong></a></li>
+            <li><a href="projeto.html" style="color: var(--colombia-blue);"><strong>inicio</strong></a></li>
+            <li><a href="login.html" style="color: var(--colombia-red);"><strong>Login</strong></a></li>
+        </ul>
+    </nav>
+    <h1 style="color: var(--colombia-red); font-weight: 900;">Aposte pequeno Ganhe Grande</h1>
+    <p class="text-muted">A maior emoção de Bogotá</p>
+</header>
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-8">
+            <h2 class="mb-4" style="color: var(--colombia-yellow)">COMBATES AO VIVO</h2>
+            
+            <div class="bet-card">
+                <div class="row text-center align-items-center">
+                    <div class="col-4"><strong>Bazilisco Cafetão</strong></div>
+                    <div class="col-4 text-danger fw-bold">VS</div>
+                    <div class="col-4"><strong>jose drogado</strong></div>
+                </div>
+                <div class="row mt-3">
+                    <div class="col-4">
+                        <button class="odd-button" onclick="selecionarAposta('Bazilisco Cafetão', 3.40)">
+                            1 <br> <strong>3.45</strong>
+                        </button>
+                    </div>
+                    <div class="col-4">
+                        <button class="odd-button" onclick="selecionarAposta('Empate', 2.0)">
+                            X <br> <strong>1.40</strong>
+                        </button>
+                    </div>
+                    <div class="col-4">
+                        <button class="odd-button" onclick="selecionarAposta('Jose Drogado', 2.10)">
+                            2 <br> <strong>2.10</strong>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div id="bet-slip">
+                <h4 class="text-center" style="color: var(--colombia-blue)">BOLETIM DE APOSTA</h4>
+                <div id="aposta-vazia" class="text-muted text-center py-3 small">Selecione um anão para apostar</div>
+                
+                <div id="detalhes-aposta" style="display: none;">
+                    <p><strong>Seleção:</strong> <span id="nome-selecionado" class="text-warning"></span></p>
+                    <p><strong>Odds:</strong> <span id="valor-odd" class="fw-bold"></span></p>
+                    
+                    <label class="form-label mt-2">Quanto quer apostar? (€)</label>
+                    <input type="number" id="valor-investido" class="form-control bg-dark text-white border-secondary mb-3" oninput="calcularRetorno()" value="10">
+                    
+                    <div class="p-3 bg-black rounded border border-secondary text-center">
+                        <small class="text-muted">RETORNO POTENCIAL</small>
+                        <h4 class="text-success m-0">€ <span id="ganho-potencial">0.00</span></h4>
+                    </div>
+                    <button class="btn btn-danger w-100 mt-3 fw-bold py-2">CONFIRMAR APOSTA</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer-pagamentos">
+    <div class="container">
+        <p class="text-muted small mb-3">MÉTODOS DE PAGAMENTO SEGUROS</p>
+        <div class="logos-grid">
+            <img src="Gemini_Generated_Image_ec52naec52naec52.png" alt="Pagamentos">
+        </div>
+        <div class="footer-bottom">
+            <hr style="border-color: #333">
+            &copy; 2026 Rinha de Anões Colombianos - Bogotá D.C.
+        </div>
+    </div>
+</footer>
+
+<script>
+    let oddAtual = 0;
+
+    function selecionarAposta(nome, valor) {
+        document.getElementById('aposta-vazia').style.display = 'none';
+        document.getElementById('detalhes-aposta').style.display = 'block';
+        
+        document.getElementById('nome-selecionado').innerText = nome;
+        document.getElementById('valor-odd').innerText = valor;
+        
+        oddAtual = valor;
+        calcularRetorno();
+    }
+
+    function calcularRetorno() {
+        const investido = document.getElementById('valor-investido').value;
+        const total = (investido * oddAtual).toFixed(2);
+        document.getElementById('ganho-potencial').innerText = total;
+    }
+</script>
+
+</body>
+</html>
